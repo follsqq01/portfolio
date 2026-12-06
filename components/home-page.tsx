@@ -32,6 +32,10 @@ export default function HomePage() {
                 '. I’m in my third year at HSE Art and Design School, studying Design and Digital Product Promotion.',
               )}
             </p>
+            <p>{t(
+              'Преподаю дизайн и медиатехнологии в частной средней школе.',
+              'I also teach design and media technology at a private secondary school.',
+            )}</p>
           </div>
           <div className="profile-skills mono">{t('UX/UI, брендинг, веб-дизайн, иллюстрация', 'UX/UI, branding, web design, illustration')}</div>
         </section>

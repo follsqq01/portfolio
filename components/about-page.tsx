@@ -57,7 +57,7 @@ export default function AboutPage(){
 
         <div className="narrative-col">
           <h3 className="narrative-col-title">
-            {t('Школа дизайна ВШЭ & Менторство', 'HSE Design & Mentorship')}
+            {t('ВШЭ, менторство и преподавание', 'HSE Design, mentorship and teaching')}
           </h3>
           <p className="narrative-col-text">
             {t(
@@ -71,11 +71,28 @@ export default function AboutPage(){
               'I am a mentor for Design, the largest degree programme. I bring together a team of mentors, and together we help first-year students settle into university life.'
             )}
           </p>
+          <p className="narrative-col-text">
+            {t(
+              'Также преподаю дизайн и медиатехнологии ученикам частной средней школы.',
+              'I also teach design and media technology to students at a private secondary school.',
+            )}
+          </p>
         </div>
 
       </div>
     </section>
-    <section className="about-facts"><div className="mono">05 / NOTES</div><div className="facts-grid"><p>{t('Люблю визуальные исследования, социальные проекты и работать над ивентами!', 'I love visual research, social impact projects, and working on events!')}</p><p>{t('Призёр промтВыходных от Сбера, обучался на курсах ВТБ по продуктовому дизайну.', 'Award winner at Sber Prompt Weekend, completed VTB product design courses.')}</p><p>{t('Победитель HSE CREATIVE OPEN в номинации «Социально значимый цифровой продукт».', 'Winner of HSE CREATIVE OPEN in the “Socially Significant Digital Product” category.')}</p></div></section>
+    <section className="about-facts">
+      <div className="mono">05 / NOTES</div>
+      <div className="facts-grid">
+        <p>{t('Люблю визуальные исследования, социальные проекты и работать над ивентами!', 'I love visual research, social impact projects, and working on events!')}</p>
+        <p>{t('Призёр промтВыходных от Сбера, обучался на курсах ВТБ по продуктовому дизайну.', 'Award winner at Sber Prompt Weekend, completed VTB product design courses.')}</p>
+        <p>{t('Победитель HSE CREATIVE OPEN в номинации «Социально значимый цифровой продукт».', 'Winner of HSE CREATIVE OPEN in the “Socially Significant Digital Product” category.')}</p>
+        <p>{t(
+          'Занял 2-е место с проектом PENTA-Q на «Фабрике дизайна 3.0», конкурсе Агентства креативных индустрий при поддержке Правительства Москвы.',
+          'Placed second with PENTA-Q at Design Factory 3.0, a competition run by the Creative Industries Agency with support from the Moscow City Government.',
+        )}</p>
+      </div>
+    </section>
     <AboutMoodboard/>
   </main><Footer/></div>
 }
