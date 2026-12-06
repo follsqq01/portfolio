@@ -178,6 +178,7 @@ export const allProjects: Project[] = [
   },
   {
     slug: 'vershki-i-koreshki',
+    hidden: true,
     title: 'ВЕРШКИ И КОРЕШКИ',
     subtitle: 'Фестиваль поколений',
     tags: ['Дизайн события', 'Организация'],
