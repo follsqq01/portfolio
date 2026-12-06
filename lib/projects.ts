@@ -581,7 +581,7 @@ export const allProjects: Project[] = [
   {
     slug: 'yarko',
     award: {
-      image: 'yarko.svg',
+      image: 'yarko.svg?v=2',
       label: { ru: '2-е место на креатоне «Ярко»', en: '2nd place at the YARKO Creatathon' },
     },
     title: 'ЯРКО',
