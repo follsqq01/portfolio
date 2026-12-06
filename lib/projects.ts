@@ -545,10 +545,6 @@ export const allProjects: Project[] = [
   },
   {
     slug: 'penta-q', title: 'PENTA-Q', subtitle: 'Модификатор инженерных пластиков',
-    award: {
-      image: 'penta-q.svg',
-      label: { ru: '2-е место на «Фабрике дизайна 3.0»', en: '2nd place at Design Factory 3.0' },
-    },
     tags: ['Айдентика', '3D & Моушн'], cover: 'PENTA_/frame-89.webp', year: '2026', color: '#dedede',
     paragraphs: [
       'Нашей задачей в рамках конкурса «Фабрика Дизайна» было с нуля разработать нейминг и фирменный стиль для молодой технологической компании, создав современную визуальную систему с генеративной графикой.',
