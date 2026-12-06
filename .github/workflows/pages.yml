@@ -28,6 +28,7 @@ jobs:
       - run: npm run build:pages
         env:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_PUBLIC_YANDEX_METRIKA_ID: '114914637'
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist/pages
