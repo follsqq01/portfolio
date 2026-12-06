@@ -6,6 +6,7 @@ import {AboutQuickFacts} from './about-quickfacts';
 import {AboutMoodboard} from './about-moodboard';
 import {AboutVideo} from './about-video';
 import {ProfilePhoto3D} from './profile-photo-3d';
+import {EmployerNames} from './employer-name';
 
 export default function AboutPage(){
   const {lang,t}=useLanguage();
@@ -18,7 +19,14 @@ export default function AboutPage(){
       <p className="profile-location mono">{t('Москва, РФ','Moscow, Russia')}</p>
       <div className="profile-bio">
         <p>{t('Привет! Я Руслан, дизайнер. Мне интересно находить форму для сложных идей и превращать их в понятные визуальные системы.',"Hi! I'm Ruslan, a designer. I like finding a form for complex ideas and turning them into clear visual systems.")}</p>
-        <p>{t('Я работаю с брендингом, цифровыми продуктами, веб-дизайном и генеративным контентом. Сейчас я дизайнер в OMEGA EVENTS и студент третьего курса Школы дизайна НИУ ВШЭ.',"I work across branding, digital products, web design and generative content. I'm currently a designer at OMEGA EVENTS and a third-year student at HSE Art and Design School.")}</p>
+        <p>
+          {t(
+            'Я работаю с брендингом, цифровыми продуктами, веб-дизайном и генеративным контентом. Сейчас я дизайнер в\u00a0',
+            'I work across branding, digital products, web design and generative content. I’m currently a designer at ',
+          )}
+          <EmployerNames />
+          {t('. Учусь на третьем курсе Школы дизайна НИУ ВШЭ.', '. I’m in my third year at HSE Art and Design School.')}
+        </p>
       </div>
       <div className="about-links"><a className="text-link" href="https://t.me/huhuhuqq" target="_blank" rel="noopener noreferrer">Telegram <ArrowUpRight size={14}/></a><span className="mono">UX/UI · BRANDING · WEB · ILLUSTRATION</span></div>
     </section>

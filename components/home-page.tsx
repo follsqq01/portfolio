@@ -4,6 +4,7 @@ import { Header, Footer, ProjectCard } from './portfolio';
 import { useLanguage } from './language';
 import { projects } from '../lib/projects';
 import { ProfilePhoto3D } from './profile-photo-3d';
+import { EmployerNames } from './employer-name';
 
 export default function HomePage() {
   const { lang, t } = useLanguage();
@@ -23,7 +24,14 @@ export default function HomePage() {
           <p className="profile-location mono">{t('Москва, РФ', 'Moscow, Russia')}</p>
           <div className="profile-bio">
             <p>{t('Привет! Я Руслан, дизайнер, и я очень рад видеть вас здесь.', "Hi! I'm Ruslan, a designer. I'm very glad to see you here.")}</p>
-            <p>{t('Я дизайнер в OMEGA EVENTS и студент третьего курса Школы дизайна НИУ ВШЭ, где изучаю дизайн и продвижение цифрового продукта.', "I'm a designer at OMEGA EVENTS and a third-year student at HSE Art and Design School, where I study Design and Digital Product Promotion.")}</p>
+            <p>
+              {t('Я дизайнер в\u00a0', "I'm a designer at ")}
+              <EmployerNames />
+              {t(
+                '. Учусь на третьем курсе Школы дизайна НИУ ВШЭ на профиле «Дизайн и продвижение цифрового продукта».',
+                '. I’m in my third year at HSE Art and Design School, studying Design and Digital Product Promotion.',
+              )}
+            </p>
           </div>
           <div className="profile-skills mono">{t('UX/UI, брендинг, веб-дизайн, иллюстрация', 'UX/UI, branding, web design, illustration')}</div>
         </section>

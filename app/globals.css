@@ -1169,3 +1169,110 @@
     width: 22%;
   }
 }
+
+.employer-trigger {
+  display: inline-block;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  cursor: pointer;
+  background: linear-gradient(#ffe658, #ffe658) left 75% / 0 62% no-repeat;
+  transition: background-size .28s ease;
+}
+
+.employer-trigger[data-popup-open],
+.employer-trigger:focus-visible {
+  background-size: 100% 62%;
+}
+
+@media (hover: hover) {
+  .employer-trigger:hover {
+    background-size: 100% 62%;
+  }
+}
+
+.employer-trigger:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
+.employer-positioner {
+  z-index: 100;
+}
+
+.employer-card {
+  width: min(312px, calc(100vw - 28px));
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--foreground);
+  background: var(--background);
+  box-shadow: 0 8px 26px #00000014;
+  font-family: var(--font-sans);
+  transform-origin: var(--transform-origin);
+  transition: opacity .16s ease, transform .16s ease;
+}
+
+.employer-card[data-starting-style],
+.employer-card[data-ending-style] {
+  opacity: 0;
+  transform: scale(.98);
+}
+
+.employer-card-arrow {
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  transform: rotate(45deg);
+}
+
+.employer-card-arrow[data-side='top'] {
+  bottom: -5px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.employer-card-arrow[data-side='bottom'] {
+  top: -5px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.employer-visual {
+  aspect-ratio: 1.82;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--line);
+}
+
+.employer-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.employer-visual-briket {
+  padding: 15px;
+  background: #01a161;
+}
+
+.employer-visual-briket img {
+  object-fit: contain;
+}
+
+.employer-card-copy {
+  padding: 9px 5px 5px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.employer-card-clients {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 11px;
+}
