@@ -1,12 +1,14 @@
 'use client';
 // Ordinary document links support the static Vercel deployment.
 /* oxlint-disable next/no-html-link-for-pages */
+import type { PointerEvent } from 'react';
 import { typography } from '../lib/typography';
 import { ArrowUpRight, ArrowRight, ArrowLeft } from 'lucide-react';
 import { projects } from '../lib/projects';
 import { useLanguage } from './language';
 import { SoundToggle } from './sound-provider';
 import { ProjectCover } from './project-cover';
+import { OptimizedImage } from './optimized-image';
 import { EmailButton } from './email-button';
 
 export function Header({ active = 'home' }: { active?: string }) {
@@ -94,6 +96,22 @@ export function Tags({ tags }: { tags: string[] }) {
     </div>
   );
 }
+
+function tiltAward(event: PointerEvent<HTMLDivElement>) {
+  if (event.pointerType !== 'mouse') return;
+
+  const cover = event.currentTarget;
+  const rect = cover.getBoundingClientRect();
+  if (rect.width === 0 || rect.height === 0) return;
+
+  const x = (event.clientX - rect.left) / rect.width;
+  const y = (event.clientY - rect.top) / rect.height;
+  cover.style.setProperty('--award-rotate-x', `${(0.5 - y) * 28}deg`);
+  cover.style.setProperty('--award-rotate-y', `${(x - 0.5) * 34}deg`);
+  cover.style.setProperty('--award-light-x', `${x * 100}%`);
+  cover.style.setProperty('--award-light-y', `${y * 100}%`);
+}
+
 export function ProjectCard({
   project,
 }: {
@@ -102,15 +120,22 @@ export function ProjectCard({
 }) {
   const { lang } = useLanguage();
   const p = lang === 'en' ? project.en : project;
+  const { award } = project;
   return (
     <a
       href={`/projects/${project.slug}`}
       className="project-card"
-      aria-label={`${p.title} — ${p.subtitle}`}
+      aria-label={`${p.title} — ${p.subtitle}${award ? `. ${award.label[lang]}` : ''}`}
 
     >
-      <div className="cover">
+      <div className="cover project-card-cover" onPointerMove={award ? tiltAward : undefined}>
         <ProjectCover project={project} title={p.title} />
+        {award && (
+          <div className="project-award" aria-hidden="true">
+            <OptimizedImage src={`/media/awards/${award.image}`} alt="" width={312} height={483} draggable={false} />
+            <div className="project-award-glare" />
+          </div>
+        )}
       </div>
       <div className="project-caption">
         <h2>{typography(p.title)}</h2>

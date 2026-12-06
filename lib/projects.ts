@@ -4,6 +4,7 @@ export interface Project {
   en: { title: string; subtitle: string; tags: string[]; paragraphs: string[] };
   color: string;
   hidden?: boolean;
+  award?: { image: string; label: { ru: string; en: string } };
   role?: { ru: string; en: string };
   outcomes?: { value: string; ru: string; en: string }[];
   sections?: { ru: { title: string; text: string }; en: { title: string; text: string } }[];
@@ -79,6 +80,10 @@ export const allProjects: Project[] = [
   },
   {
     "slug": "koreshki",
+    award: {
+      image: 'koreshki.webp',
+      label: { ru: '1-е место на HSE Creative Open', en: '1st place at HSE Creative Open' },
+    },
     "title": "@КОРЕШКИ",
     "subtitle": "Аудиосказки от бабушек и дедушек",
     "tags": [
@@ -249,6 +254,10 @@ export const allProjects: Project[] = [
   },
   {
     "slug": "weare",
+    award: {
+      image: 'weare.webp',
+      label: { ru: '3-е место на «Промпт-выходных»', en: '3rd place at Prompt Weekend' },
+    },
     "title": "WeAre",
     "subtitle": "Архив историй",
     "tags": [
@@ -536,6 +545,10 @@ export const allProjects: Project[] = [
   },
   {
     slug: 'penta-q', title: 'PENTA-Q', subtitle: 'Модификатор инженерных пластиков',
+    award: {
+      image: 'penta-q.webp',
+      label: { ru: '2-е место на «Фабрике дизайна 3.0»', en: '2nd place at Design Factory 3.0' },
+    },
     tags: ['Айдентика', '3D & Моушн'], cover: 'PENTA_/frame-89.webp', year: '2026', color: '#dedede',
     paragraphs: [
       'Нашей задачей в рамках конкурса «Фабрика Дизайна» было с нуля разработать нейминг и фирменный стиль для молодой технологической компании, создав современную визуальную систему с генеративной графикой.',
@@ -571,6 +584,10 @@ export const allProjects: Project[] = [
   },
   {
     slug: 'yarko',
+    award: {
+      image: 'yarko.webp',
+      label: { ru: '2-е место на креатоне «Ярко»', en: '2nd place at the YARKO Creatathon' },
+    },
     title: 'ЯРКО',
     subtitle: 'Мерч для анимационной студии',
     tags: ['Мерч', 'Айдентика'],
