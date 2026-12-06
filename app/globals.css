@@ -1181,7 +1181,7 @@
   text-underline-offset: 3px;
   white-space: nowrap;
   cursor: pointer;
-  background: linear-gradient(#ffe658, #ffe658) left 75% / 0 62% no-repeat;
+  background: linear-gradient(#fff4ad, #fff4ad) left 75% / 0 62% no-repeat;
   transition: background-size .28s ease;
 }
 
