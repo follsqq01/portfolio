@@ -1285,20 +1285,20 @@
   position: absolute;
   top: 0;
   right: 4%;
-  width: 18%;
-  max-width: 72px;
+  width: 22%;
+  max-width: 88px;
   pointer-events: none;
   transform: perspective(360px) rotateX(0deg) rotateY(0deg);
   transform-origin: top center;
-  filter: drop-shadow(0 2px 3px #0004);
-  transition: transform .32s ease, filter .32s ease;
+  filter: drop-shadow(0 1px 5px #0002);
+  transition: transform .32s ease;
 }
 
 .project-award img {
   height: auto;
 }
 
-.project-card:hover .cover .project-award img {
+.project-card:hover .project-card-cover:has(.project-award) img {
   opacity: 1;
 }
 
@@ -1317,7 +1317,6 @@
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .project-card-cover:hover .project-award {
     transform: perspective(360px) rotateX(var(--award-rotate-x, 0deg)) rotateY(var(--award-rotate-y, 0deg));
-    filter: drop-shadow(0 4px 5px #0005);
     transition-duration: .12s;
   }
 
