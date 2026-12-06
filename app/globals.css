@@ -1282,19 +1282,40 @@
 }
 
 .project-award {
+  --award-shape: polygon(0 0, 100% 0, 100% 100%, 50% 74.5%, 0 100%);
   position: absolute;
   top: 0;
   right: 4%;
   width: 22%;
   max-width: 88px;
-  pointer-events: none;
-  transform: perspective(360px) rotateX(0deg) rotateY(0deg);
-  transform-origin: top center;
-  filter: drop-shadow(0 1px 5px #0002);
-  transition: transform .32s ease;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.project-award-face {
+  position: relative;
+  transform-origin: 50% 0;
+  transition: transform .42s cubic-bezier(.22, 1.3, .36, 1);
+}
+
+.project-award-shadow {
+  position: absolute;
+  inset: 0;
+  translate: 0 1px;
+  filter: blur(4px);
+}
+
+.project-award-shadow::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: #0002;
+  clip-path: var(--award-shape);
 }
 
 .project-award img {
+  position: relative;
   height: auto;
 }
 
@@ -1305,7 +1326,7 @@
 .project-award-glare {
   position: absolute;
   inset: 0;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 74.5%, 0 100%);
+  clip-path: var(--award-shape);
   background: radial-gradient(
     ellipse 90% 44% at var(--award-light-x, 50%) var(--award-light-y, 45%),
     #fffe, #fff5 32%, transparent 76%
@@ -1315,12 +1336,21 @@
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .project-card-cover:hover .project-award {
-    transform: perspective(360px) rotateX(var(--award-rotate-x, 0deg)) rotateY(var(--award-rotate-y, 0deg));
+  .project-card-cover:hover .project-award:not([data-dragging]) .project-award-face {
+    transform: skewX(var(--award-skew, 0deg)) scaleY(var(--award-scale, 1));
     transition-duration: .12s;
   }
 
   .project-card-cover:hover .project-award-glare {
     opacity: .46;
   }
+}
+
+.project-award[data-dragging] {
+  cursor: grabbing;
+}
+
+.project-award[data-dragging] .project-award-face {
+  transform: skewX(var(--award-pull-skew)) scaleY(var(--award-pull-scale));
+  transition-duration: .06s;
 }

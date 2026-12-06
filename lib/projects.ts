@@ -81,7 +81,7 @@ export const allProjects: Project[] = [
   {
     "slug": "koreshki",
     award: {
-      image: 'koreshki.webp',
+      image: 'koreshki.svg',
       label: { ru: '1-е место на HSE Creative Open', en: '1st place at HSE Creative Open' },
     },
     "title": "@КОРЕШКИ",
@@ -255,7 +255,7 @@ export const allProjects: Project[] = [
   {
     "slug": "weare",
     award: {
-      image: 'weare.webp',
+      image: 'weare.svg',
       label: { ru: '3-е место на «Промпт-выходных»', en: '3rd place at Prompt Weekend' },
     },
     "title": "WeAre",
@@ -546,7 +546,7 @@ export const allProjects: Project[] = [
   {
     slug: 'penta-q', title: 'PENTA-Q', subtitle: 'Модификатор инженерных пластиков',
     award: {
-      image: 'penta-q.webp',
+      image: 'penta-q.svg',
       label: { ru: '2-е место на «Фабрике дизайна 3.0»', en: '2nd place at Design Factory 3.0' },
     },
     tags: ['Айдентика', '3D & Моушн'], cover: 'PENTA_/frame-89.webp', year: '2026', color: '#dedede',
@@ -585,7 +585,7 @@ export const allProjects: Project[] = [
   {
     slug: 'yarko',
     award: {
-      image: 'yarko.webp',
+      image: 'yarko.svg',
       label: { ru: '2-е место на креатоне «Ярко»', en: '2nd place at the YARKO Creatathon' },
     },
     title: 'ЯРКО',
