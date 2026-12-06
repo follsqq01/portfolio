@@ -7,7 +7,11 @@ import './globals.css';
 const metrikaId = process.env.NEXT_PUBLIC_YANDEX_METRIKA_ID;
 const metrikaCounter = metrikaId && /^\d+$/.test(metrikaId) ? metrikaId : null;
 
-export const metadata: Metadata = { title: 'Ruslan Melkumyan — Designer', description: 'Multimedia design, branding and digital products. Portfolio of Ruslan Melkumyan.' };
+export const metadata: Metadata = {
+  title: 'Ruslan Melkumyan — Designer',
+  description: 'Multimedia design, branding and digital products. Portfolio of Ruslan Melkumyan.',
+  icons: { icon: { url: '/favicon.svg?v=star', type: 'image/svg+xml', sizes: 'any' } },
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
