@@ -88,8 +88,8 @@ export default function AboutPage(){
         <p>{t('Призёр промтВыходных от Сбера, обучался на курсах ВТБ по продуктовому дизайну.', 'Award winner at Sber Prompt Weekend, completed VTB product design courses.')}</p>
         <p>{t('Победитель HSE CREATIVE OPEN в номинации «Социально значимый цифровой продукт».', 'Winner of HSE CREATIVE OPEN in the “Socially Significant Digital Product” category.')}</p>
         <p>{t(
-          'Занял 2-е место с проектом PENTA-Q на «Фабрике дизайна 3.0», конкурсе Агентства креативных индустрий при поддержке Правительства Москвы.',
-          'Placed second with PENTA-Q at Design Factory 3.0, a competition run by the Creative Industries Agency with support from the Moscow City Government.',
+          'Победитель «Фабрики дизайна 3.0», конкурса Агентства креативных индустрий при поддержке Правительства Москвы.',
+          'Winner of Design Factory 3.0, a competition run by the Creative Industries Agency with support from the Moscow City Government.',
         )}</p>
       </div>
     </section>
