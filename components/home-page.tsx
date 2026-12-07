@@ -28,14 +28,10 @@ export default function HomePage() {
               {t('Я дизайнер в\u00a0', "I'm a designer at ")}
               <EmployerNames />
               {t(
-                '. Учусь на третьем курсе Школы дизайна НИУ ВШЭ на профиле «Дизайн и продвижение цифрового продукта».',
-                '. I’m in my third year at HSE Art and Design School, studying Design and Digital Product Promotion.',
+                ', а ещё преподаю дизайн и медиатехнологии в частной средней школе. Учусь на третьем курсе Школы дизайна НИУ ВШЭ на профиле «Дизайн и продвижение цифрового продукта».',
+                ' and teach design and media technology at a private secondary school. I’m in my third year at HSE Art and Design School, studying Design and Digital Product Promotion.',
               )}
             </p>
-            <p>{t(
-              'Преподаю дизайн и медиатехнологии в частной средней школе.',
-              'I also teach design and media technology at a private secondary school.',
-            )}</p>
           </div>
           <div className="profile-skills mono">{t('UX/UI, брендинг, веб-дизайн, иллюстрация', 'UX/UI, branding, web design, illustration')}</div>
         </section>

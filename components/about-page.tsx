@@ -25,7 +25,10 @@ export default function AboutPage(){
             'I work across branding, digital products, web design and generative content. I’m currently a designer at ',
           )}
           <EmployerNames />
-          {t('. Учусь на третьем курсе Школы дизайна НИУ ВШЭ.', '. I’m in my third year at HSE Art and Design School.')}
+          {t(
+            ', а ещё преподаю дизайн и медиатехнологии в частной средней школе. Учусь на третьем курсе Школы дизайна НИУ ВШЭ.',
+            ' and teach design and media technology at a private secondary school. I’m in my third year at HSE Art and Design School.',
+          )}
         </p>
       </div>
       <div className="about-links"><a className="text-link" href="https://t.me/huhuhuqq" target="_blank" rel="noopener noreferrer">Telegram <ArrowUpRight size={14}/></a><span className="mono">UX/UI · BRANDING · WEB · ILLUSTRATION</span></div>
